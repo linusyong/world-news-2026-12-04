@@ -4,5 +4,10 @@ import shutil
 
 OUT = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(OUT, exist_ok=True)
-shutil.copyfile("entry.png", os.path.join(OUT, "entry.png"))
-print("wrote entry.png")
+target = os.path.join(OUT, "entry.png")
+shutil.copyfile("entry.png", target)
+
+size = os.path.getsize(target)
+if size < 1 or size > 1_048_576:
+    raise SystemExit(f"entry.png is {size} bytes; the limit is 1 MiB")
+print(f"wrote {target} ({size} bytes)")
