@@ -23,30 +23,28 @@
 
   .lead { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 7px 0 0; }
   .lcard { background: #fffdf6; border: 1.5px solid #17140f; display: flex; flex-direction: column; overflow: hidden; }
-  .lscene { height: 101px; border-bottom: 1.2px solid #17140f; position: relative; overflow: hidden; }
+  .lscene { height: 100px; border-bottom: 1.2px solid #17140f; position: relative; overflow: hidden; }
   .lscene svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
   .lbody { padding: 5px 8px 4px; display: flex; flex-direction: column; flex: 1; min-height: 0; }
   .meta { display: flex; justify-content: space-between; align-items: center; font-size: 6.8px; font-weight: 800;
     letter-spacing: .12em; text-transform: uppercase; color: #8f2b22; }
   .chip { font-size: 5.9px; letter-spacing: .1em; padding: 1px 4px 1px; border-radius: 2px; color: #fffdf6; background: #1f6b43; }
   .chip.rep { background: #9a6a12; } .chip.live { background: #b3241c; } .chip.off { background: #2f5fa8; }
-  .lcard h2 { font-family: "DejaVu Serif", Georgia, serif; font-size: 26px; line-height: 1.01; letter-spacing: -.022em; margin: 2px 0 2px; }
-  .lcard p { font-size: 9.4px; line-height: 1.22; margin: 0; color: #3a352d; }
+  .lcard h2 { font-family: "DejaVu Serif", Georgia, serif; font-size: 25.5px; line-height: 1.01; letter-spacing: -.022em; margin: 2px 0 2px; }
+  .lcard p { font-size: 9.3px; line-height: 1.22; margin: 0; color: #3a352d; }
   .src { margin-top: auto; font-size: 6.2px; letter-spacing: .06em; text-transform: uppercase; color: #6b6459; }
   .src b { color: #8f2b22; font-weight: 800; }
 
   .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 7px; }
-  .card { background: #fffdf6; border: 1.2px solid #17140f; display: flex; flex-direction: column; overflow: hidden; height: 160px; }
-  .scene { height: 50px; border-bottom: 1px solid #17140f; position: relative; overflow: hidden; flex: none; }
+  .card { background: #fffdf6; border: 1.2px solid #17140f; display: flex; flex-direction: column; overflow: hidden; height: 154px; }
+  .scene { height: 49px; border-bottom: 1px solid #17140f; position: relative; overflow: hidden; flex: none; }
   .scene svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
   .body { padding: 3px 6px 3px; display: flex; flex-direction: column; flex: 1; min-height: 0; }
   .tag { display: flex; justify-content: space-between; align-items: center; font-size: 6.1px; font-weight: 800;
     letter-spacing: .1em; text-transform: uppercase; color: #8f2b22; margin-bottom: 1px; }
   .tag em { font-style: normal; color: #17140f; }
-  .card h3 { font-family: "DejaVu Serif", Georgia, serif; font-size: 15px; line-height: 1.03; letter-spacing: -.012em; margin: 0 0 1px; }
-  .card p { font-size: 8.35px; line-height: 1.18; margin: 0; color: #3a352d; }
-  .why { font-size: 6.7px !important; line-height: 1.2 !important; margin-top: 2px !important; color: #7d271f !important; }
-  .why b { color: #17140f; }
+  .card h3 { font-family: "DejaVu Serif", Georgia, serif; font-size: 15px; line-height: 1.04; letter-spacing: -.012em; margin: 0 0 2px; }
+  .card p { font-size: 8.45px; line-height: 1.21; margin: 0; color: #3a352d; }
   .card .src { font-size: 5.9px; }
 
   .stats { display: grid; grid-template-columns: repeat(6, 1fr); border-top: 2.5px solid #17140f; border-bottom: 1px solid #17140f; margin-top: 6px; }
@@ -59,7 +57,7 @@
   .also h4 { margin: 0 0 2px; font-size: 8.3px; letter-spacing: .12em; text-transform: uppercase; color: #8f2b22; }
   .also h4 b { color: #17140f; }
   .briefs { column-count: 3; column-gap: 12px; column-rule: 1px solid rgba(23,20,15,.25); }
-  .brief { font-size: 7.95px; line-height: 1.2; margin: 0 0 1.8px; break-inside: avoid; color: #3a352d; }
+  .brief { font-size: 7.85px; line-height: 1.19; margin: 0 0 1.8px; break-inside: avoid; color: #3a352d; }
   .brief b { color: #17140f; }
 
   .foot { display: flex; justify-content: space-between; gap: 10px; margin-top: auto; padding-top: 2px;
@@ -70,7 +68,7 @@
 <body>
 <div class="poster">
   <header>
-    <div class="topline"><span>The world in one day &middot; a front page</span><span>Friday file <i>&middot; 30 stories &middot; 9 regions &middot; reported into 4 December 2026</i></span></div>
+    <div class="topline"><span>The world in one day &middot; a front page</span><span>Friday file <i>&middot; 26 stories &middot; 9 regions &middot; reported into 4 December 2026</i></span></div>
     <h1>Friday <b>4</b> December 2026</h1>
     <div class="deck">Hormuz mines &middot; Rubio tells NATO Russia is stalling &middot; Eisenkot moves &middot; Hasina stays away &middot; Huang grilled &middot; Woolworths misled &middot; Kim goes home</div>
     <div class="rule"></div><div class="hair"></div>
@@ -79,16 +77,16 @@
   <div class="lead">
     <article class="lcard">
       <div class="lscene">
-        <svg viewBox="0 0 320 101" preserveAspectRatio="none">
-          <rect width="320" height="101" fill="#cfe0e6"/>
-          <circle cx="274" cy="18" r="9" fill="#f0cf79"/>
-          <rect y="55" width="320" height="46" fill="#6d97a6"/>
-          <path d="M0 69 Q80 63 160 69 T320 67" stroke="#4b7383" stroke-width="2" fill="none"/>
-          <path d="M52 58h158l-14 16H66z" fill="#233a44"/>
-          <rect x="68" y="44" width="120" height="14" fill="#2e4a55"/>
-          <rect x="78" y="34" width="30" height="10" fill="#e9e3d3"/>
-          <rect x="114" y="36" width="16" height="8" fill="#b3241c"/>
-          <rect x="138" y="36" width="16" height="8" fill="#e9e3d3"/>
+        <svg viewBox="0 0 320 100" preserveAspectRatio="none">
+          <rect width="320" height="100" fill="#cfe0e6"/>
+          <circle cx="274" cy="20" r="10" fill="#f0cf79"/>
+          <rect y="55" width="320" height="45" fill="#6d97a6"/>
+          <path d="M0 68 Q80 62 160 68 T320 66" stroke="#4b7383" stroke-width="2" fill="none"/>
+          <path d="M56 58h154l-14 16H70z" fill="#233a44"/>
+          <rect x="72" y="44" width="116" height="14" fill="#2e4a55"/>
+          <rect x="82" y="34" width="30" height="10" fill="#e9e3d3"/>
+          <rect x="118" y="36" width="16" height="8" fill="#b3241c"/>
+          <rect x="142" y="36" width="16" height="8" fill="#e9e3d3"/>
           <path d="M206 58l10-14 8 10 10-16 9 18 11-10 8 14z" fill="#e8842a"/>
           <path d="M214 60l6-8 6 6 7-10 6 12z" fill="#f2c14e"/>
           <path d="M210 40q-6 8-2 16" stroke="#7c8a8f" stroke-width="3" fill="none"/>
@@ -102,42 +100,42 @@
       <div class="lbody">
         <div class="meta"><span>Middle East &middot; <em>Iran war</em></span><span class="chip live">live</span></div>
         <h2>Tehran says tankers hit mines in Hormuz</h2>
-        <p>Iran&rsquo;s IRGC says an oil tanker caught fire after striking a sea mine, as Washington&rsquo;s blockade turns back 163 commercial vessels.</p>
+        <p>Iran&rsquo;s IRGC says an oil tanker caught fire after striking a sea mine in the Strait of Hormuz, as Washington&rsquo;s blockade turns back 163 commercial vessels.</p>
         <div class="src"><b>Claim</b> &middot; Al Jazeera &middot; Reuters &middot; AP</div>
       </div>
     </article>
 
     <article class="lcard">
       <div class="lscene">
-        <svg viewBox="0 0 320 101" preserveAspectRatio="none">
-          <rect width="320" height="101" fill="#243449"/>
-          <rect y="80" width="320" height="21" fill="#1b2740"/>
+        <svg viewBox="0 0 320 100" preserveAspectRatio="none">
+          <rect width="320" height="100" fill="#243449"/>
+          <rect y="78" width="320" height="22" fill="#1b2740"/>
           <g stroke="#4a668f" stroke-width="1">
-            <rect x="18" y="16" width="58" height="38" fill="#fffdf6"/>
-            <path d="M18 22h58M18 29h58M18 36h58M18 43h58" stroke="#b3241c" stroke-width="4"/>
-            <rect x="18" y="16" width="25" height="20" fill="#2f5fa8"/>
+            <rect x="20" y="18" width="60" height="38" fill="#fffdf6"/>
+            <path d="M20 24h60M20 31h60M20 38h60M20 45h60" stroke="#b3241c" stroke-width="4"/>
+            <rect x="20" y="18" width="26" height="20" fill="#2f5fa8"/>
           </g>
-          <rect x="88" y="16" width="58" height="38" fill="#2f5fa8" stroke="#4a668f"/>
+          <rect x="92" y="18" width="60" height="38" fill="#2f5fa8" stroke="#4a668f"/>
           <g fill="#f2c14e">
-            <circle cx="99" cy="25" r="2"/><circle cx="111" cy="25" r="2"/><circle cx="123" cy="25" r="2"/><circle cx="135" cy="25" r="2"/>
-            <circle cx="94" cy="35" r="2"/><circle cx="106" cy="35" r="2"/><circle cx="118" cy="35" r="2"/><circle cx="130" cy="35" r="2"/><circle cx="142" cy="35" r="2"/>
-            <circle cx="99" cy="45" r="2"/><circle cx="111" cy="45" r="2"/><circle cx="123" cy="45" r="2"/><circle cx="135" cy="45" r="2"/>
+            <circle cx="104" cy="27" r="2"/><circle cx="116" cy="27" r="2"/><circle cx="128" cy="27" r="2"/><circle cx="140" cy="27" r="2"/>
+            <circle cx="98" cy="37" r="2"/><circle cx="110" cy="37" r="2"/><circle cx="122" cy="37" r="2"/><circle cx="134" cy="37" r="2"/><circle cx="146" cy="37" r="2"/>
+            <circle cx="104" cy="47" r="2"/><circle cx="116" cy="47" r="2"/><circle cx="128" cy="47" r="2"/><circle cx="140" cy="47" r="2"/>
           </g>
-          <rect x="158" y="16" width="58" height="19" fill="#5b8fd1" stroke="#4a668f"/>
-          <rect x="158" y="35" width="58" height="19" fill="#f2c14e" stroke="#4a668f"/>
-          <rect x="228" y="16" width="58" height="38" fill="#1b2740" stroke="#4a668f"/>
-          <path d="M257 24l10 6v12l-10 6-10-6V30z" fill="none" stroke="#e9e3d3" stroke-width="2"/>
-          <path d="M257 30l5 3v6l-5 3-5-3v-6z" fill="#e9e3d3"/>
-          <rect x="100" y="66" width="122" height="26" fill="#e9e3d3" stroke="#17140f" stroke-width="1.5"/>
-          <rect x="144" y="57" width="7" height="11" rx="3.5" fill="#17140f"/>
-          <path d="M112 74h58M112 80h40" stroke="#9a6a12" stroke-width="3"/>
-          <path d="M100 94h122" stroke="#b3241c" stroke-width="3"/>
+          <rect x="164" y="18" width="60" height="20" fill="#5b8fd1" stroke="#4a668f"/>
+          <rect x="164" y="38" width="60" height="18" fill="#f2c14e" stroke="#4a668f"/>
+          <rect x="236" y="18" width="60" height="38" fill="#1b2740" stroke="#4a668f"/>
+          <path d="M266 26l10 6v12l-10 6-10-6V32z" fill="none" stroke="#e9e3d3" stroke-width="2"/>
+          <path d="M266 32l5 3v6l-5 3-5-3v-6z" fill="#e9e3d3"/>
+          <rect x="104" y="66" width="128" height="28" fill="#e9e3d3" stroke="#17140f" stroke-width="1.5"/>
+          <rect x="150" y="56" width="7" height="12" rx="3.5" fill="#17140f"/>
+          <path d="M118 74h62M118 80h42" stroke="#9a6a12" stroke-width="3"/>
+          <path d="M104 94h128" stroke="#b3241c" stroke-width="3"/>
         </svg>
       </div>
       <div class="lbody">
         <div class="meta"><span>Europe &middot; <em>Ukraine / NATO</em></span><span class="chip rep">reported</span></div>
         <h2>Rubio: Russia is not serious about peace</h2>
-        <p>Washington&rsquo;s top diplomat tells NATO Moscow is stalling talks and calls the war a Russian strategic mistake.</p>
+        <p>Washington&rsquo;s top diplomat tells NATO ministers Moscow is stalling talks and calls the war a Russian strategic mistake, as Kyiv presses allies for more air defence.</p>
         <div class="src"><b>Reported</b> &middot; JPost &middot; Reuters</div>
       </div>
     </article>
@@ -161,7 +159,6 @@
         <div class="tag"><span>Middle East &middot; <em>Israel</em></span><span class="chip rep">reported</span></div>
         <h3>Eisenkot opens coalition talks</h3>
         <p>Six B&rsquo;Yachad MKs defy Bennett and back a Netanyahu-free cabinet; a minority government is on the table.</p>
-        <p class="why"><b>Why it matters:</b> a Netanyahu-free cabinet would end two years of deadlock.</p>
         <div class="src"><b>Reported</b> &middot; JPost</div>
       </div>
     </article>
@@ -187,7 +184,6 @@
         <div class="tag"><span>South Asia &middot; <em>Bangladesh</em></span><span class="chip rep">reported</span></div>
         <h3>Hasina defers return; Dhaka says she is not welcome</h3>
         <p>The ousted premier stays in India after Dhaka calls her an &ldquo;unwanted guest&rdquo;; Delhi keeps its options open.</p>
-        <p class="why"><b>Why it matters:</b> her return could reignite the uprising that ousted her.</p>
         <div class="src"><b>Reported</b> &middot; Times of India &middot; Dhaka</div>
       </div>
     </article>
@@ -212,7 +208,6 @@
         <div class="tag"><span>East Asia &middot; <em>China / DPRK</em></span><span class="chip">confirmed</span></div>
         <h3>Kim wraps up his first China state visit</h3>
         <p>Pyongyang&rsquo;s leader tours Tianjin port and new districts as Beijing and Pyongyang pledge closer ties after 15 years.</p>
-        <p class="why"><b>Why it matters:</b> closer ties deepen North Korea&rsquo;s dependence on Beijing.</p>
         <div class="src"><b>Confirmed</b> &middot; AP &middot; SCMP</div>
       </div>
     </article>
@@ -236,7 +231,6 @@
         <div class="tag"><span>East Asia &middot; <em>Japan / China</em></span><span class="chip rep">reported</span></div>
         <h3>Japan on alert after China radar incident</h3>
         <p>Tokyo scrambles patrols and protests Beijing&rsquo;s &ldquo;combat-readiness&rdquo; air activity near the islands.</p>
-        <p class="why"><b>Why it matters:</b> radar incidents raise the risk of a mid-air clash.</p>
         <div class="src"><b>Reported</b> &middot; Japan Times &middot; SCMP</div>
       </div>
     </article>
@@ -261,7 +255,6 @@
         <div class="tag"><span>Oceania &middot; <em>Australia</em></span><span class="chip off">court</span></div>
         <h3>Woolworths misled shoppers, court finds</h3>
         <p>The Federal Court rules fake &ldquo;price drop&rdquo; promotions broke consumer law; penalties loom.</p>
-        <p class="why"><b>Why it matters:</b> the ruling sets a benchmark for supermarket pricing.</p>
         <div class="src"><b>Ruled</b> &middot; ABC &middot; Guardian</div>
       </div>
     </article>
@@ -286,7 +279,6 @@
         <div class="tag"><span>Oceania &middot; <em>New Zealand</em></span><span class="chip off">seized</span></div>
         <h3>156kg of cocaine seized at Tauranga</h3>
         <p>Police link the port haul to a transnational ring; four arrests follow a months-long operation.</p>
-        <p class="why"><b>Why it matters:</b> Pacific ports are a known route for cartel cocaine.</p>
         <div class="src"><b>Seized</b> &middot; NZ Herald &middot; Police</div>
       </div>
     </article>
@@ -310,7 +302,6 @@
         <div class="tag"><span>Oceania &middot; <em>Climate</em></span><span class="chip rep">forecast</span></div>
         <h3>40&deg;C heat and fire bans hit Sydney</h3>
         <p>Total fire bans cover Greater Sydney as the forecast tops 40&deg;C and Western Sydney swelters.</p>
-        <p class="why"><b>Why it matters:</b> hot, dry winds raise bushfire risk across the state.</p>
         <div class="src"><b>Forecast</b> &middot; BOM &middot; ABC</div>
       </div>
     </article>
@@ -337,7 +328,6 @@
         <div class="tag"><span>Europe &middot; <em>Britain</em></span><span class="chip off">nhs data</span></div>
         <h3>Record flu hospitalisations in England</h3>
         <p>Hospitals hold more flu patients than at any time of year on record; officials fear Christmas pressures.</p>
-        <p class="why"><b>Why it matters:</b> NHS capacity is tightest just before Christmas.</p>
         <div class="src"><b>Official</b> &middot; Guardian &middot; NHS</div>
       </div>
     </article>
@@ -358,7 +348,6 @@
         <div class="tag"><span>Africa &middot; <em>DR Congo</em></span><span class="chip off">who</span></div>
         <h3>Ebola outbreak reaches 6,025 dead</h3>
         <p>Health teams report 12,354 cases in the widening outbreak; a trial vaccine is not yet ready.</p>
-        <p class="why"><b>Why it matters:</b> the outbreak is outpacing vaccine and contact tracing.</p>
         <div class="src"><b>Official</b> &middot; WHO &middot; AP</div>
       </div>
     </article>
@@ -383,7 +372,6 @@
         <div class="tag"><span>Africa &middot; <em>Nigeria</em></span><span class="chip rep">reported</span></div>
         <h3>52 killed in coordinated attacks</h3>
         <p>Two days of raids in Borgu, north-central Nigeria, leave more than 50 dead and villages emptied.</p>
-        <p class="why"><b>Why it matters:</b> armed groups are spreading across north-central states.</p>
         <div class="src"><b>Reported</b> &middot; AP &middot; local officials</div>
       </div>
     </article>
@@ -408,7 +396,6 @@
         <div class="tag"><span>Americas &middot; <em>US Senate</em></span><span class="chip rep">hearing</span></div>
         <h3>Senators accuse Huang of misleading Congress</h3>
         <p>Nvidia&rsquo;s CEO denies smuggling chips to China; Warren says &ldquo;lying to Congress is a felony&rdquo;.</p>
-        <p class="why"><b>Why it matters:</b> chip controls are the front line of the US-China tech war.</p>
         <div class="src"><b>Reported</b> &middot; Guardian &middot; CNA</div>
       </div>
     </article>
@@ -431,7 +418,6 @@
         <div class="tag"><span>Americas &middot; <em>Brazil</em></span><span class="chip off">ibge</span></div>
         <h3>Brazil&rsquo;s economy shrinks 0.4%</h3>
         <p>Latin America&rsquo;s biggest economy contracts in the third quarter as high rates cool demand.</p>
-        <p class="why"><b>Why it matters:</b> slower growth narrows the budget before elections.</p>
         <div class="src"><b>Official</b> &middot; IBGE &middot; Rio Times</div>
       </div>
     </article>
@@ -443,7 +429,7 @@
     <div class="stat"><strong>40&deg;C</strong><span>forecast for Sydney, fire bans</span></div>
     <div class="stat"><strong>6,025</strong><span>Ebola deaths in DR Congo</span></div>
     <div class="stat"><strong>52</strong><span>killed in Nigeria attacks</span></div>
-    <div class="stat"><strong>13:30Z</strong><span>US November payrolls due</span></div>
+    <div class="stat"><strong>12,354</strong><span>Ebola cases in DR Congo</span></div>
   </div>
 
   <div class="also">
@@ -452,7 +438,7 @@
       <p class="brief"><b>Climate:</b> November is the first month on record more than 2&deg;C above pre-industrial levels, Copernicus says.</p>
       <p class="brief"><b>Markets:</b> Bitcoin falls 14% on the week to near $50,000, a two-year low, as risk appetite fades.</p>
       <p class="brief"><b>Washington:</b> the November US jobs report is due at 13:30Z, the first after the shutdown backlog.</p>
-      <p class="brief"><b>Gaza:</b> winter storms flood 2,800 shelters holding more than 20,000 displaced people; hospitals warn over fuel.</p>
+      <p class="brief"><b>Gaza:</b> winter storms flood tent camps holding more than 20,000 displaced people; hospitals warn over fuel.</p>
       <p class="brief"><b>Ethiopia:</b> parliament backs a presidential system; Abiy Ahmed is set to lead the six-year term.</p>
       <p class="brief"><b>Haiti:</b> national police and Salvadoran troops retake a coast guard base and power plant from gangs.</p>
       <p class="brief"><b>Venezuela:</b> opposition leader Edmundo Gonzalez says he will return from Spanish exile.</p>
@@ -461,16 +447,12 @@
       <p class="brief"><b>South Korea:</b> Seoul apartment prices fall for the first time in two years, official data show.</p>
       <p class="brief"><b>India:</b> the Rajya Sabha backs a larger Lok Sabha in a 177&ndash;65 vote, redrawing the 2029 map.</p>
       <p class="brief"><b>Italy:</b> unions stage a general strike over the budget, closing schools and transport in major cities.</p>
-      <p class="brief"><b>New Zealand:</b> David Jones&rsquo;s collapse leaves $20m owed and 104 jobs lost; administrators urge liquidation.</p>
-      <p class="brief"><b>Sport:</b> Tiger Woods finishes last in the 20-man field on his return to competitive golf after two years.</p>
-      <p class="brief"><b>Nature:</b> a higher snow leopard count reflects better surveys, not recovery, scientists warn.</p>
-      <p class="brief"><b>Chicago:</b> the city settles with Grubhub for $17.5m over pandemic-era restaurant fees.</p>
     </div>
   </div>
 
   <div class="foot">
     <span><b>Date check:</b> every item is first reported, ruled, or in force on Friday 4 December 2026, local time; wire times are UTC.</span>
-    <span><b>Sources:</b> Al Jazeera, Reuters, AP, JPost, TOI, SCMP, ABC, NZ Herald, Guardian, Japan Times, WHO, Copernicus.</span>
+    <span><b>Sources:</b> Al Jazeera, Reuters, AP, JPost, TOI, SCMP, ABC, NZ Herald, Guardian, WHO, Copernicus.</span>
   </div>
 </div>
 </body>
