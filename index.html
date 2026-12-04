@@ -14,129 +14,160 @@
   .topline { display: flex; justify-content: space-between; align-items: baseline; font-size: 9px; font-weight: 800;
     letter-spacing: .16em; text-transform: uppercase; color: #8f2b22; }
   .topline i { font-style: normal; color: #17140f; letter-spacing: .12em; }
-  h1 { font-family: "DejaVu Serif", Georgia, serif; font-weight: 700; font-size: 76px; line-height: .92;
+  h1 { font-family: "DejaVu Serif", Georgia, serif; font-weight: 700; font-size: 74px; line-height: .92;
     letter-spacing: -.045em; margin: 2px 0 0; white-space: nowrap; }
   h1 b { color: #b3241c; font-weight: 700; }
-  .deck { font-size: 12.4px; font-weight: 800; color: #7d271f; margin: 2px 0 5px; white-space: nowrap; overflow: hidden; }
+  .deck { font-size: 12.2px; font-weight: 800; color: #7d271f; margin: 2px 0 4px; white-space: nowrap; overflow: hidden; }
   .rule { height: 4px; background: #17140f; }
   .hair { height: 1px; background: #17140f; margin-top: 1px; }
 
-  .lead { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 7px 0 0; }
-  .lcard { background: #fffdf6; border: 1.5px solid #17140f; display: flex; flex-direction: column; overflow: hidden; }
-  .lscene { height: 100px; border-bottom: 1.2px solid #17140f; position: relative; overflow: hidden; }
+  .regions { display: flex; justify-content: space-between; border-bottom: 1px solid rgba(23,20,15,.5);
+    margin: 4px 0 0; padding: 1px 0 2px; font-size: 6.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #555047; }
+  .regions b { color: #8f2b22; }
+  .regions i { font-style: normal; color: #17140f; }
+
+  .lead { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; margin: 6px 0 0; }
+  .lcard { background: #fffdf6; border: 1.4px solid #17140f; display: flex; flex-direction: column; overflow: hidden; }
+  .lscene { height: 91px; border-bottom: 1.2px solid #17140f; position: relative; overflow: hidden; flex: none; }
   .lscene svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
-  .lbody { padding: 5px 8px 4px; display: flex; flex-direction: column; flex: 1; min-height: 0; }
-  .meta { display: flex; justify-content: space-between; align-items: center; font-size: 6.8px; font-weight: 800;
-    letter-spacing: .12em; text-transform: uppercase; color: #8f2b22; }
-  .chip { font-size: 5.9px; letter-spacing: .1em; padding: 1px 4px 1px; border-radius: 2px; color: #fffdf6; background: #1f6b43; }
+  .lbody { padding: 4px 7px 4px; display: flex; flex-direction: column; flex: 1; min-height: 0; }
+  .meta { display: flex; justify-content: space-between; align-items: center; font-size: 6.4px; font-weight: 800;
+    letter-spacing: .11em; text-transform: uppercase; color: #8f2b22; }
+  .chip { font-size: 5.7px; letter-spacing: .09em; padding: 1px 4px 1px; border-radius: 2px; color: #fffdf6; background: #1f6b43; }
   .chip.rep { background: #9a6a12; } .chip.live { background: #b3241c; } .chip.off { background: #2f5fa8; }
-  .lcard h2 { font-family: "DejaVu Serif", Georgia, serif; font-size: 25.5px; line-height: 1.01; letter-spacing: -.022em; margin: 2px 0 2px; }
-  .lcard p { font-size: 9.3px; line-height: 1.22; margin: 0; color: #3a352d; }
-  .src { margin-top: auto; font-size: 6.2px; letter-spacing: .06em; text-transform: uppercase; color: #6b6459; }
+  .lcard h2 { font-family: "DejaVu Serif", Georgia, serif; font-size: 21px; line-height: 1.01; letter-spacing: -.022em; margin: 2px 0 2px; }
+  .lcard p { font-size: 8.9px; line-height: 1.21; margin: 0; color: #3a352d; }
+  .src { margin-top: auto; font-size: 5.9px; letter-spacing: .055em; text-transform: uppercase; color: #6b6459; }
   .src b { color: #8f2b22; font-weight: 800; }
 
-  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 7px; }
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 6px; }
   .card { background: #fffdf6; border: 1.2px solid #17140f; display: flex; flex-direction: column; overflow: hidden; height: 154px; }
-  .scene { height: 49px; border-bottom: 1px solid #17140f; position: relative; overflow: hidden; flex: none; }
+  .scene { height: 48px; border-bottom: 1px solid #17140f; position: relative; overflow: hidden; flex: none; }
   .scene svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
-  .body { padding: 3px 6px 3px; display: flex; flex-direction: column; flex: 1; min-height: 0; }
-  .tag { display: flex; justify-content: space-between; align-items: center; font-size: 6.1px; font-weight: 800;
-    letter-spacing: .1em; text-transform: uppercase; color: #8f2b22; margin-bottom: 1px; }
+  .body { padding: 2px 6px 2px; display: flex; flex-direction: column; flex: 1; min-height: 0; }
+  .tag { display: flex; justify-content: space-between; align-items: center; font-size: 5.9px; font-weight: 800;
+    letter-spacing: .09em; text-transform: uppercase; color: #8f2b22; margin-bottom: 1px; }
   .tag em { font-style: normal; color: #17140f; }
-  .card h3 { font-family: "DejaVu Serif", Georgia, serif; font-size: 15px; line-height: 1.04; letter-spacing: -.012em; margin: 0 0 2px; }
-  .card p { font-size: 8.45px; line-height: 1.21; margin: 0; color: #3a352d; }
-  .card .src { font-size: 5.9px; }
+  .card h3 { font-family: "DejaVu Serif", Georgia, serif; font-size: 14.2px; line-height: 1.03; letter-spacing: -.012em; margin: 0 0 1px; }
+  .card p { font-size: 8.3px; line-height: 1.19; margin: 0; color: #3a352d; }
+  .card .src { font-size: 5.7px; }
 
-  .stats { display: grid; grid-template-columns: repeat(6, 1fr); border-top: 2.5px solid #17140f; border-bottom: 1px solid #17140f; margin-top: 6px; }
+  .stats { display: grid; grid-template-columns: repeat(6, 1fr); border-top: 2.5px solid #17140f; border-bottom: 1px solid #17140f; margin-top: 5px; }
   .stat { padding: 2px 7px 3px; border-right: 1px solid rgba(23,20,15,.28); }
   .stat:last-child { border-right: 0; }
   .stat strong { display: block; font: 700 20px "DejaVu Serif", Georgia, serif; letter-spacing: -.03em; color: #b3241c; line-height: 1; }
-  .stat span { display: block; font-size: 6.1px; letter-spacing: .05em; text-transform: uppercase; color: #555047; line-height: 1.15; }
+  .stat span { display: block; font-size: 5.9px; letter-spacing: .045em; text-transform: uppercase; color: #555047; line-height: 1.15; }
 
-  .also { border-top: 2.5px solid #17140f; padding-top: 3px; margin-top: 5px; }
-  .also h4 { margin: 0 0 2px; font-size: 8.3px; letter-spacing: .12em; text-transform: uppercase; color: #8f2b22; }
+  .also { border-top: 2.5px solid #17140f; padding-top: 3px; margin-top: 4px; }
+  .also h4 { margin: 0 0 2px; font-size: 8.1px; letter-spacing: .12em; text-transform: uppercase; color: #8f2b22; }
   .also h4 b { color: #17140f; }
-  .briefs { column-count: 3; column-gap: 12px; column-rule: 1px solid rgba(23,20,15,.25); }
-  .brief { font-size: 7.85px; line-height: 1.19; margin: 0 0 1.8px; break-inside: avoid; color: #3a352d; }
+  .briefs { column-count: 4; column-gap: 10px; column-rule: 1px solid rgba(23,20,15,.22); }
+  .brief { font-size: 7.7px; line-height: 1.2; margin: 0 0 1.7px; break-inside: avoid; color: #3a352d; }
   .brief b { color: #17140f; }
 
   .foot { display: flex; justify-content: space-between; gap: 10px; margin-top: auto; padding-top: 2px;
-    border-top: 1px solid rgba(23,20,15,.3); font-size: 6.1px; letter-spacing: .04em; color: #6b6459; }
+    border-top: 1px solid rgba(23,20,15,.3); font-size: 5.9px; letter-spacing: .04em; color: #6b6459; }
   .foot b { color: #8f2b22; }
 </style>
 </head>
 <body>
 <div class="poster">
   <header>
-    <div class="topline"><span>The world in one day &middot; a front page</span><span>Friday file <i>&middot; 26 stories &middot; 9 regions &middot; reported into 4 December 2026</i></span></div>
+    <div class="topline"><span>The world in one day &middot; a front page</span><span>Friday file <i>&middot; 35 stories &middot; 9 regions &middot; reported into 4 December 2026</i></span></div>
     <h1>Friday <b>4</b> December 2026</h1>
-    <div class="deck">Hormuz mines &middot; Rubio tells NATO Russia is stalling &middot; Eisenkot moves &middot; Hasina stays away &middot; Huang grilled &middot; Woolworths misled &middot; Kim goes home</div>
+    <div class="deck">Hormuz mines &middot; Rubio tells NATO Russia is stalling &middot; Huang grilled &middot; Eisenkot moves &middot; Hasina stays away &middot; Woolworths misled &middot; Kim goes home</div>
     <div class="rule"></div><div class="hair"></div>
+    <div class="regions"><span><b>Middle East</b> <i>3</i></span><span><b>Europe</b> <i>2</i></span><span><b>South Asia</b> <i>1</i></span><span><b>East Asia</b> <i>2</i></span><span><b>Oceania</b> <i>3</i></span><span><b>Africa</b> <i>2</i></span><span><b>Americas</b> <i>2</i></span><span><b>Global</b> <i>1</i></span><span><b>Also</b> <i>20 briefs</i></span></div>
   </header>
 
   <div class="lead">
     <article class="lcard">
       <div class="lscene">
-        <svg viewBox="0 0 320 100" preserveAspectRatio="none">
-          <rect width="320" height="100" fill="#cfe0e6"/>
-          <circle cx="274" cy="20" r="10" fill="#f0cf79"/>
-          <rect y="55" width="320" height="45" fill="#6d97a6"/>
-          <path d="M0 68 Q80 62 160 68 T320 66" stroke="#4b7383" stroke-width="2" fill="none"/>
-          <path d="M56 58h154l-14 16H70z" fill="#233a44"/>
-          <rect x="72" y="44" width="116" height="14" fill="#2e4a55"/>
-          <rect x="82" y="34" width="30" height="10" fill="#e9e3d3"/>
-          <rect x="118" y="36" width="16" height="8" fill="#b3241c"/>
-          <rect x="142" y="36" width="16" height="8" fill="#e9e3d3"/>
-          <path d="M206 58l10-14 8 10 10-16 9 18 11-10 8 14z" fill="#e8842a"/>
-          <path d="M214 60l6-8 6 6 7-10 6 12z" fill="#f2c14e"/>
-          <path d="M210 40q-6 8-2 16" stroke="#7c8a8f" stroke-width="3" fill="none"/>
-          <path d="M198 38q-9 10-3 20" stroke="#9aa7ad" stroke-width="2.4" fill="none"/>
-          <circle cx="242" cy="76" r="10" fill="#3f2a20" stroke="#17140f" stroke-width="2"/>
-          <path d="M242 60v-5M242 92v-5M226 76h-5M263 76h5M231 65l-4-4M253 65l4-4M231 87l-4 4M253 87l4 4" stroke="#17140f" stroke-width="2.4"/>
-          <path d="M268 64h48l-8 10h-34z" fill="#5c6d74"/><rect x="282" y="56" width="14" height="8" fill="#8a9aa0"/>
-          <path d="M296 56v-8" stroke="#17140f" stroke-width="2"/>
+        <svg viewBox="0 0 320 96" preserveAspectRatio="none">
+          <rect width="320" height="96" fill="#cfe0e6"/>
+          <circle cx="274" cy="18" r="9" fill="#f0cf79"/>
+          <rect y="53" width="320" height="43" fill="#6d97a6"/>
+          <path d="M0 66 Q80 60 160 66 T320 64" stroke="#4b7383" stroke-width="2" fill="none"/>
+          <path d="M52 56h158l-14 16H66z" fill="#233a44"/>
+          <rect x="68" y="42" width="120" height="14" fill="#2e4a55"/>
+          <rect x="78" y="32" width="30" height="10" fill="#e9e3d3"/>
+          <rect x="114" y="34" width="16" height="8" fill="#b3241c"/>
+          <rect x="138" y="34" width="16" height="8" fill="#e9e3d3"/>
+          <path d="M206 56l10-14 8 10 10-16 9 18 11-10 8 14z" fill="#e8842a"/>
+          <path d="M214 58l6-8 6 6 7-10 6 12z" fill="#f2c14e"/>
+          <path d="M210 38q-6 8-2 16" stroke="#7c8a8f" stroke-width="3" fill="none"/>
+          <path d="M198 36q-9 10-3 20" stroke="#9aa7ad" stroke-width="2.4" fill="none"/>
+          <circle cx="242" cy="74" r="10" fill="#3f2a20" stroke="#17140f" stroke-width="2"/>
+          <path d="M242 58v-5M242 90v-5M226 74h-5M263 74h5M231 63l-4-4M253 63l4-4M231 85l-4 4M253 85l4 4" stroke="#17140f" stroke-width="2.4"/>
+          <path d="M268 62h48l-8 10h-34z" fill="#5c6d74"/><rect x="282" y="54" width="14" height="8" fill="#8a9aa0"/>
+          <path d="M296 54v-8" stroke="#17140f" stroke-width="2"/>
         </svg>
       </div>
       <div class="lbody">
         <div class="meta"><span>Middle East &middot; <em>Iran war</em></span><span class="chip live">live</span></div>
         <h2>Tehran says tankers hit mines in Hormuz</h2>
-        <p>Iran&rsquo;s IRGC says an oil tanker caught fire after striking a sea mine in the Strait of Hormuz, as Washington&rsquo;s blockade turns back 163 commercial vessels.</p>
+        <p>Iran&rsquo;s IRGC says an oil tanker caught fire after striking a sea mine, as Washington&rsquo;s blockade turns back 163 commercial vessels.</p>
         <div class="src"><b>Claim</b> &middot; Al Jazeera &middot; Reuters &middot; AP</div>
       </div>
     </article>
 
     <article class="lcard">
       <div class="lscene">
-        <svg viewBox="0 0 320 100" preserveAspectRatio="none">
-          <rect width="320" height="100" fill="#243449"/>
-          <rect y="78" width="320" height="22" fill="#1b2740"/>
+        <svg viewBox="0 0 320 96" preserveAspectRatio="none">
+          <rect width="320" height="96" fill="#243449"/>
+          <rect y="76" width="320" height="20" fill="#1b2740"/>
           <g stroke="#4a668f" stroke-width="1">
-            <rect x="20" y="18" width="60" height="38" fill="#fffdf6"/>
-            <path d="M20 24h60M20 31h60M20 38h60M20 45h60" stroke="#b3241c" stroke-width="4"/>
-            <rect x="20" y="18" width="26" height="20" fill="#2f5fa8"/>
+            <rect x="18" y="14" width="58" height="38" fill="#fffdf6"/>
+            <path d="M18 20h58M18 27h58M18 34h58M18 41h58" stroke="#b3241c" stroke-width="4"/>
+            <rect x="18" y="14" width="25" height="20" fill="#2f5fa8"/>
           </g>
-          <rect x="92" y="18" width="60" height="38" fill="#2f5fa8" stroke="#4a668f"/>
+          <rect x="88" y="14" width="58" height="38" fill="#2f5fa8" stroke="#4a668f"/>
           <g fill="#f2c14e">
-            <circle cx="104" cy="27" r="2"/><circle cx="116" cy="27" r="2"/><circle cx="128" cy="27" r="2"/><circle cx="140" cy="27" r="2"/>
-            <circle cx="98" cy="37" r="2"/><circle cx="110" cy="37" r="2"/><circle cx="122" cy="37" r="2"/><circle cx="134" cy="37" r="2"/><circle cx="146" cy="37" r="2"/>
-            <circle cx="104" cy="47" r="2"/><circle cx="116" cy="47" r="2"/><circle cx="128" cy="47" r="2"/><circle cx="140" cy="47" r="2"/>
+            <circle cx="99" cy="23" r="2"/><circle cx="111" cy="23" r="2"/><circle cx="123" cy="23" r="2"/><circle cx="135" cy="23" r="2"/>
+            <circle cx="94" cy="33" r="2"/><circle cx="106" cy="33" r="2"/><circle cx="118" cy="33" r="2"/><circle cx="130" cy="33" r="2"/><circle cx="142" cy="33" r="2"/>
+            <circle cx="99" cy="43" r="2"/><circle cx="111" cy="43" r="2"/><circle cx="123" cy="43" r="2"/><circle cx="135" cy="43" r="2"/>
           </g>
-          <rect x="164" y="18" width="60" height="20" fill="#5b8fd1" stroke="#4a668f"/>
-          <rect x="164" y="38" width="60" height="18" fill="#f2c14e" stroke="#4a668f"/>
-          <rect x="236" y="18" width="60" height="38" fill="#1b2740" stroke="#4a668f"/>
-          <path d="M266 26l10 6v12l-10 6-10-6V32z" fill="none" stroke="#e9e3d3" stroke-width="2"/>
-          <path d="M266 32l5 3v6l-5 3-5-3v-6z" fill="#e9e3d3"/>
-          <rect x="104" y="66" width="128" height="28" fill="#e9e3d3" stroke="#17140f" stroke-width="1.5"/>
-          <rect x="150" y="56" width="7" height="12" rx="3.5" fill="#17140f"/>
-          <path d="M118 74h62M118 80h42" stroke="#9a6a12" stroke-width="3"/>
-          <path d="M104 94h128" stroke="#b3241c" stroke-width="3"/>
+          <rect x="158" y="14" width="58" height="19" fill="#5b8fd1" stroke="#4a668f"/>
+          <rect x="158" y="33" width="58" height="19" fill="#f2c14e" stroke="#4a668f"/>
+          <rect x="228" y="14" width="58" height="38" fill="#1b2740" stroke="#4a668f"/>
+          <path d="M257 22l10 6v12l-10 6-10-6V28z" fill="none" stroke="#e9e3d3" stroke-width="2"/>
+          <path d="M257 28l5 3v6l-5 3-5-3v-6z" fill="#e9e3d3"/>
+          <rect x="100" y="62" width="122" height="26" fill="#e9e3d3" stroke="#17140f" stroke-width="1.5"/>
+          <rect x="144" y="53" width="7" height="11" rx="3.5" fill="#17140f"/>
+          <path d="M112 70h58M112 76h40" stroke="#9a6a12" stroke-width="3"/>
+          <path d="M100 90h122" stroke="#b3241c" stroke-width="3"/>
         </svg>
       </div>
       <div class="lbody">
         <div class="meta"><span>Europe &middot; <em>Ukraine / NATO</em></span><span class="chip rep">reported</span></div>
         <h2>Rubio: Russia is not serious about peace</h2>
-        <p>Washington&rsquo;s top diplomat tells NATO ministers Moscow is stalling talks and calls the war a Russian strategic mistake, as Kyiv presses allies for more air defence.</p>
+        <p>Washington&rsquo;s top diplomat tells NATO Moscow is stalling talks and calls the war a Russian strategic mistake.</p>
         <div class="src"><b>Reported</b> &middot; JPost &middot; Reuters</div>
+      </div>
+    </article>
+
+    <article class="lcard">
+      <div class="lscene">
+        <svg viewBox="0 0 320 96" preserveAspectRatio="none">
+          <rect width="320" height="96" fill="#d8dde4"/>
+          <rect y="62" width="320" height="34" fill="#bcc6d2"/>
+          <path d="M18 62V30h112v32z" fill="#fffdf6" stroke="#17140f" stroke-width="1.5"/>
+          <path d="M18 30l56-14 56 14z" fill="#fffdf6" stroke="#17140f" stroke-width="1.5"/>
+          <path d="M42 36v26M76 36v26M110 36v26" stroke="#8f8a80" stroke-width="2"/>
+          <rect x="150" y="28" width="54" height="36" fill="#2e4a55" stroke="#17140f" stroke-width="1.5"/>
+          <rect x="157" y="35" width="40" height="22" fill="#5b8fd1"/>
+          <path d="M166 42h22M166 49h14" stroke="#e9e3d3" stroke-width="2.4"/>
+          <path d="M216 46h48l-8 9h-40z" fill="#8f2b22"/>
+          <path d="M274 24h9v34h-9z" fill="#17140f"/><path d="M278 24v-7" stroke="#17140f" stroke-width="2"/>
+          <text x="290" y="44" font-family="DejaVu Sans" font-size="13" font-weight="700" fill="#b3241c">AI</text>
+          <path d="M150 70h80" stroke="#17140f" stroke-width="2"/>
+        </svg>
+      </div>
+      <div class="lbody">
+        <div class="meta"><span>Americas &middot; <em>US Senate</em></span><span class="chip rep">hearing</span></div>
+        <h2>Senators accuse Huang of misleading Congress</h2>
+        <p>Nvidia&rsquo;s CEO denies smuggling chips to China; Warren says &ldquo;lying to Congress is a felony&rdquo;.</p>
+        <div class="src"><b>Reported</b> &middot; Guardian &middot; CNA</div>
       </div>
     </article>
   </div>
@@ -379,30 +410,6 @@
     <article class="card">
       <div class="scene">
         <svg viewBox="0 0 320 72" preserveAspectRatio="none">
-          <rect width="320" height="72" fill="#d8dde4"/>
-          <rect y="54" width="320" height="18" fill="#bcc6d2"/>
-          <path d="M22 54V26h110v28z" fill="#fffdf6" stroke="#17140f" stroke-width="1.5"/>
-          <path d="M22 26l55-12 55 12z" fill="#fffdf6" stroke="#17140f" stroke-width="1.5"/>
-          <path d="M46 32v22M78 32v22M110 32v22" stroke="#8f8a80" stroke-width="2"/>
-          <rect x="146" y="26" width="46" height="30" fill="#2e4a55" stroke="#17140f" stroke-width="1.5"/>
-          <rect x="152" y="32" width="34" height="18" fill="#5b8fd1"/>
-          <path d="M160 38h18M160 44h12" stroke="#e9e3d3" stroke-width="2"/>
-          <path d="M204 40h44l-8 8h-36z" fill="#8f2b22"/>
-          <path d="M258 22h8v32h-8z" fill="#17140f"/><path d="M262 22v-6" stroke="#17140f" stroke-width="2"/>
-          <text x="274" y="40" font-family="DejaVu Sans" font-size="12" font-weight="700" fill="#b3241c">AI</text>
-        </svg>
-      </div>
-      <div class="body">
-        <div class="tag"><span>Americas &middot; <em>US Senate</em></span><span class="chip rep">hearing</span></div>
-        <h3>Senators accuse Huang of misleading Congress</h3>
-        <p>Nvidia&rsquo;s CEO denies smuggling chips to China; Warren says &ldquo;lying to Congress is a felony&rdquo;.</p>
-        <div class="src"><b>Reported</b> &middot; Guardian &middot; CNA</div>
-      </div>
-    </article>
-
-    <article class="card">
-      <div class="scene">
-        <svg viewBox="0 0 320 72" preserveAspectRatio="none">
           <rect width="320" height="72" fill="#d7e0e8"/>
           <path d="M48 20l36 12-36 12z" fill="#1f7a4e"/><circle cx="48" cy="32" r="3" fill="#f2c14e"/>
           <path d="M110 16h14v8h-14zM110 40h14v8h-14z" fill="#f2c14e"/>
@@ -421,6 +428,29 @@
         <div class="src"><b>Official</b> &middot; IBGE &middot; Rio Times</div>
       </div>
     </article>
+
+    <article class="card">
+      <div class="scene">
+        <svg viewBox="0 0 320 72" preserveAspectRatio="none">
+          <rect width="320" height="72" fill="#cddde0"/>
+          <rect y="38" width="320" height="34" fill="#7fa8b8"/>
+          <path d="M20 58q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 20 0" fill="#9dc0c9"/>
+          <path d="M0 62h320" stroke="#5b848f" stroke-width="2"/>
+          <path d="M34 40l16-12 16 12z" fill="#fffdf6" stroke="#17140f" stroke-width="1.5"/>
+          <path d="M60 40l14-10 14 10z" fill="#fffdf6" stroke="#17140f" stroke-width="1.5"/>
+          <path d="M96 40l12-9 12 9z" fill="#fffdf6" stroke="#17140f" stroke-width="1.5"/>
+          <path d="M140 46h44l-6 10h-32z" fill="#e6e0d2"/><rect x="150" y="38" width="24" height="8" fill="#b3241c"/>
+          <text x="204" y="40" font-family="DejaVu Sans" font-size="11" font-weight="700" fill="#17140f">2,800</text>
+          <path d="M262 44l10-8 8 8M282 50l8-6 6 6" stroke="#fffdf6" stroke-width="2" fill="none"/>
+        </svg>
+      </div>
+      <div class="body">
+        <div class="tag"><span>Middle East &middot; <em>Gaza</em></span><span class="chip rep">un report</span></div>
+        <h3>Winter storm floods 2,800 shelters</h3>
+        <p>Rain swamps tents holding more than 20,000 displaced people; hospitals warn of a fuel crisis.</p>
+        <div class="src"><b>Reported</b> &middot; UN &middot; AP</div>
+      </div>
+    </article>
   </div>
 
   <div class="stats">
@@ -429,7 +459,7 @@
     <div class="stat"><strong>40&deg;C</strong><span>forecast for Sydney, fire bans</span></div>
     <div class="stat"><strong>6,025</strong><span>Ebola deaths in DR Congo</span></div>
     <div class="stat"><strong>52</strong><span>killed in Nigeria attacks</span></div>
-    <div class="stat"><strong>12,354</strong><span>Ebola cases in DR Congo</span></div>
+    <div class="stat"><strong>13:30Z</strong><span>US November payrolls due</span></div>
   </div>
 
   <div class="also">
@@ -438,7 +468,6 @@
       <p class="brief"><b>Climate:</b> November is the first month on record more than 2&deg;C above pre-industrial levels, Copernicus says.</p>
       <p class="brief"><b>Markets:</b> Bitcoin falls 14% on the week to near $50,000, a two-year low, as risk appetite fades.</p>
       <p class="brief"><b>Washington:</b> the November US jobs report is due at 13:30Z, the first after the shutdown backlog.</p>
-      <p class="brief"><b>Gaza:</b> winter storms flood tent camps holding more than 20,000 displaced people; hospitals warn over fuel.</p>
       <p class="brief"><b>Ethiopia:</b> parliament backs a presidential system; Abiy Ahmed is set to lead the six-year term.</p>
       <p class="brief"><b>Haiti:</b> national police and Salvadoran troops retake a coast guard base and power plant from gangs.</p>
       <p class="brief"><b>Venezuela:</b> opposition leader Edmundo Gonzalez says he will return from Spanish exile.</p>
@@ -447,12 +476,21 @@
       <p class="brief"><b>South Korea:</b> Seoul apartment prices fall for the first time in two years, official data show.</p>
       <p class="brief"><b>India:</b> the Rajya Sabha backs a larger Lok Sabha in a 177&ndash;65 vote, redrawing the 2029 map.</p>
       <p class="brief"><b>Italy:</b> unions stage a general strike over the budget, closing schools and transport in major cities.</p>
+      <p class="brief"><b>New Zealand:</b> David Jones&rsquo;s collapse leaves $20m owed and 104 jobs lost; administrators urge liquidation.</p>
+      <p class="brief"><b>Sport:</b> Tiger Woods finishes last in the 20-man field on his return to competitive golf after two years.</p>
+      <p class="brief"><b>Nature:</b> a higher snow leopard count reflects better surveys, not recovery, scientists warn.</p>
+      <p class="brief"><b>Chicago:</b> the city settles with Grubhub for $17.5m over pandemic-era restaurant fees.</p>
+      <p class="brief"><b>India:</b> eight bonded-labour families are freed in Nellore after 14 years at Rs 600 a week.</p>
+      <p class="brief"><b>Norway:</b> the ruling party moves to replace the Nobel committee chair; Trump calls the prize politicised.</p>
+      <p class="brief"><b>Health:</b> the CDC says the US may need years to regain measles-elimination status.</p>
+      <p class="brief"><b>Sailing:</b> Team New Zealand and North Sails settle a sail patent dispute before the 2027 Cup.</p>
+      <p class="brief"><b>Israel:</b> police warn four children after eggs are thrown at MK Yulia Malinovsky&rsquo;s home.</p>
     </div>
   </div>
 
   <div class="foot">
     <span><b>Date check:</b> every item is first reported, ruled, or in force on Friday 4 December 2026, local time; wire times are UTC.</span>
-    <span><b>Sources:</b> Al Jazeera, Reuters, AP, JPost, TOI, SCMP, ABC, NZ Herald, Guardian, WHO, Copernicus.</span>
+    <span><b>Sources:</b> Al Jazeera, Reuters, AP, JPost, TOI, SCMP, ABC, NZ Herald, Guardian, Japan Times, WHO, Copernicus.</span>
   </div>
 </div>
 </body>

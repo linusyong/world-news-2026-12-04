@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/news-image-20261204/linusyong/world-news-2026-12-04/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 [![reward](https://make.fun/badge/news-image-20261204/linusyong/world-news-2026-12-04/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
-One front-page image that sums up the world news of Friday, 4 December 2026: 26 stories from 9 regions, drawn as a morning-edition poster by a small program that copies the image to `/output/entry.png`.
+One front-page image that sums up the world news of Friday, 4 December 2026: 35 stories from 9 regions, drawn as a morning-edition poster by a small program that copies the image to `/output/entry.png`.
 
 ## Run it
 
